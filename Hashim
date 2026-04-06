@@ -1,0 +1,52 @@
+package hashim_564689;
+import java.util.Scanner;
+public class ayman {
+		    public static void main(String[] args) {
+		    	int[][] numbers = {{100,200,300,400},{10,20,30,40},{1,2,3,4},{5,15,30,90}};  
+
+		       
+
+		                   System.out.println("Current 2D Array:");
+		            for (int i = 0; i < numbers.length; i++) {
+		                for (int j = 0; j < numbers[i].length; j++) {
+		                    System.out.print(numbers[i][j] + " ");
+		                }
+		                System.out.println();
+		            }
+
+		                   int target = 15;
+		            int indexX = -1;
+		            int indexY = -1;
+
+		            for (int i = 0; i < numbers.length; i++) {
+		                for (int j = 0; j < numbers[i].length; j++) {
+		                    if (numbers[i][j] == target) {
+		                    	indexX = i;
+		                    	indexY = j;
+		                        System.out.println("\nNumber " + target + " is found at indices: " + indexX + " & " +indexY);
+		                    }
+		                }
+		            }
+
+		            if (indexX != -1) {
+		                numbers[indexX][indexY] = 99;
+		                System.out.println("Updated value at [" + indexX + "][" + indexY + "] to 99.");
+		            }
+
+		           
+		            System.out.println("\nUpdated 2D Array:");
+		            for (int i = 0; i < numbers.length; i++) {
+		                for (int j = 0; j < numbers[i].length; j++) {
+		                    System.out.print(numbers[i][j] + " ");
+		                }
+		                System.out.println();
+		            }
+		        }
+		    }
+
+		    
+
+
+	
+
+
